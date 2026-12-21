@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product - ShopEase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><span class="brand-mark">S</span><span class="brand-name">ShopEase</span></a>
+      <nav class="nav-links">
+        <a href="/">Shop</a>
+        <a href="/orders" id="ordersLink" class="auth-only hidden">My Orders</a>
+      </nav>
+      <div class="nav-actions">
+        <div id="authArea" class="auth-area"></div>
+        <a class="cart-btn" href="/cart" aria-label="Cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Shop</a><span class="sep">/</span><span id="crumbName">Product</span>
+      </div>
+      <div id="productDetail" class="product-detail">
+        <div class="loading-state">Loading product...</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><span class="brand-mark">S</span><span class="brand-name">ShopEase</span></div>
+      <p class="footer-tag">Quality goods for everyday living.</p>
+      <p class="footer-copy">&copy; 2026 ShopEase. A demo e-commerce store.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+  <script src="/product.js"></script>
+</body>
+</html>
